@@ -10,11 +10,11 @@ Welcome to the 2021-d-gisquick wiki!
 
 ## Youtube návody
 * využití demodat
-   - ukázka publish - experimentální cesta + možnosti nastavení
-   - funkce aplikace - print tool, measure tool, pop-up, práce s vrstvami
+* ukázka publish - experimentální cesta + možnosti nastavení
+* funkce aplikace - print tool, measure tool, pop-up, práce s vrstvami
 
 ## Opravy/úpravy databáze
-* rozvinutí dokumentace + odstranění částí se starým pluginem
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Green_tick.svg/1200px-Green_tick.svg.png)rozvinutí dokumentace + odstranění částí se starým pluginem
 * vyměnit obrázek s přehledem pluginů v sekci publishing (je tam ukázán i starý plugin)
 * kde se nastaví print tool? Toto lépe popsat v dokumentaci
 
