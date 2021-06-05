@@ -9,7 +9,7 @@ Welcome to the 2021-d-gisquick wiki!
 * porovnávací lišta - porovnává 2 vybrané vrstvy
 
 ## Youtube návody
-   - využití demodat
+* využití demodat
    - ukázka publish - experimentální cesta + možnosti nastavení
    - funkce aplikace - print tool, measure tool, pop-up, práce s vrstvami
 
