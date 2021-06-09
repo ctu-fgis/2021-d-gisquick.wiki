@@ -20,7 +20,8 @@ Welcome to the 2021-d-gisquick wiki!
 * vyměnit obrázek s přehledem pluginů v sekci publishing (je tam ukázán i starý plugin)
 * kde se nastaví print tool? Toto lépe popsat v dokumentaci
 * dopsání postupů z odstraněné sekce Traditional publishing = více přiblížit přípravu mapy v pluginu před publikací
-* HOTOVO - rozvinutí dokumentace + odstranění částí se starým pluginem
+* rozvinutí dokumentace 
+* HOTOVO - odstranění částí se starým pluginem
 
 ## Chyby
 * pop-upy se nezobrazují přes ikonu i
