@@ -10,8 +10,11 @@ Welcome to the 2021-d-gisquick wiki!
 
 ## Youtube návody
 * využití demodat
-* ukázka publish - experimentální cesta + možnosti nastavení
-* funkce aplikace - print tool, measure tool, pop-up, práce s vrstvami
+1) instalace pluginu
+2) publikování dat + ukázka různých nastavení aplikace
+3) measure tool
+4) print tool
+5) ukázka schopností aplikace - pop-up. práce s vrstvami
 
 ## Opravy/úpravy databáze
 * rozvinutí dokumentace + odstranění částí se starým pluginem
