@@ -1,7 +1,7 @@
 Welcome to the 2021-d-gisquick wiki!
 
 ## Nápady:
-* česká lokalizace
+* česká lokalizace (https://github.com/gisquick/gisquick/blob/master/clients/gisquick-web/lang/cs.po)
 * vkládání vlastních bodů
 * jiné barevné UI aplikace - stačilo by třeba jen světlé/tmavé
 * nastavení průhlednosti u jednotlivých vrstev zvlášť
