@@ -24,8 +24,8 @@ Welcome to the 2021-d-gisquick wiki!
 * HOTOVO - odstranění částí se starým pluginem
 
 ## Chyby
-* pop-upy se nezobrazují přes ikonu i
 * pop-up zmizí po vypnutí atributové tabulky
-* měření polohy - perimetr v km, ale plocha v m2
+* HOTOVO - pop-upy se nezobrazují přes ikonu i
+* HOTOVO - měření polohy - perimetr v km, ale plocha v m2
 
 
