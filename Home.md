@@ -20,7 +20,6 @@ Welcome to the 2021-d-gisquick wiki!
 ## Opravy/úpravy databáze
 * vyměnit obrázek s přehledem pluginů v sekci publishing (je tam ukázán i starý plugin)
 * kde se nastaví print tool? Toto lépe popsat v dokumentaci
-* rozvinutí dokumentace 
 * HOTOVO - dopsání postupů z odstraněné sekce Traditional publishing = více přiblížit přípravu mapy v pluginu před publikací
 * HOTOVO - odstranění částí se starým pluginem
 
