@@ -24,6 +24,7 @@ Welcome to the 2021-d-gisquick wiki!
 * HOTOVO - odstranění částí se starým pluginem
 
 ## Chyby
+* (nejspíše) nutná úprava demodat Prahy - odstanění 2 qgs souborů (viz obrázek). S jejich přítomností se aplikace nenačte. ![](https://ibb.co/YWfjtCt)
 * Při publikaci projektu se nepřeklikávají záložky v rámci kroku 3.SETTINGS - respektive je stále zobrazena záložka Project a nelze překliknout na Layers nebo Topics. 
 * pop-up zmizí po vypnutí atributové tabulky
 * HOTOVO - pop-upy se nezobrazují přes ikonu i
