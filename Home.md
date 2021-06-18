@@ -13,8 +13,9 @@ Welcome to the 2021-d-gisquick wiki!
 1) HOTOVO - instalace pluginu
 2) publikování dat + ukázka různých nastavení aplikace
 3) measure tool
-4) print tool
-5) ukázka schopností aplikace - pop-up. práce s vrstvami
+4) ukázka schopností aplikace - pop-up. práce s vrstvami
+5) print tool
+
 
 ## Opravy/úpravy databáze
 * vyměnit obrázek s přehledem pluginů v sekci publishing (je tam ukázán i starý plugin)
