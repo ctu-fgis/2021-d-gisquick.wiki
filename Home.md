@@ -24,8 +24,8 @@ Welcome to the 2021-d-gisquick wiki!
 * HOTOVO - odstranění částí se starým pluginem
 
 ## Chyby
-* 1. úprava demodat Prahy - odstanění 2 qgs souborů (viz obrázek). S jejich přítomností se aplikace nenačte. ![](https://i.ibb.co/sPs3FfF/qgs-projekty-smazat.png)
-* 2. úprava demodat Prahy - odstranění vrstev "Ortophoto map" a "Population statistics". Nelze se k jejich souborům dostat automaticky. Orotofoto by asi šlo načíst, ale tu populaci bych odstranil úplně.
+* 1) úprava demodat Prahy - odstanění 2 qgs souborů (viz obrázek). S jejich přítomností se aplikace nenačte. ![](https://i.ibb.co/sPs3FfF/qgs-projekty-smazat.png)
+* 2) úprava demodat Prahy - odstranění vrstev "Ortophoto map" a "Population statistics". Nelze se k jejich souborům dostat automaticky. Orotofoto by asi šlo načíst, ale tu populaci bych odstranil úplně.
 * Při publikaci projektu se nepřeklikávají záložky v rámci kroku 3.SETTINGS - respektive je stále zobrazena záložka Project a nelze překliknout na Layers nebo Topics. 
 * pop-up zmizí po vypnutí atributové tabulky
 * HOTOVO - pop-upy se nezobrazují přes ikonu i
