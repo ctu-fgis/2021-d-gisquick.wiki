@@ -24,6 +24,7 @@ Welcome to the 2021-d-gisquick wiki!
 * HOTOVO - odstranění částí se starým pluginem
 
 ## Chyby
+* Při publikaci projektu se nepřeklikávají záložky v rámci kroku 3.SETTINGS - respektive je stále zobrazena záložka Project a nelze překliknout na Layers nebo Topics. 
 * pop-up zmizí po vypnutí atributové tabulky
 * HOTOVO - pop-upy se nezobrazují přes ikonu i
 * HOTOVO - měření polohy - perimetr v km, ale plocha v m2
