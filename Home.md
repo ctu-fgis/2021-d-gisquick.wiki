@@ -10,8 +10,7 @@ Welcome to the 2021-d-gisquick wiki!
 
 ## Youtube návody
 * využití demodat
-0) ukázka demodat
-1) instalace pluginu
+1) HOTOVO - instalace pluginu
 2) publikování dat + ukázka různých nastavení aplikace
 3) measure tool
 4) print tool
