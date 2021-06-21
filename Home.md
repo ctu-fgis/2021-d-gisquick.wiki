@@ -28,6 +28,7 @@ Welcome to the 2021-d-gisquick wiki!
 1) úprava demodat Prahy - odstanění 2 qgs souborů (viz obrázek). S jejich přítomností se aplikace nenačte. ![](https://i.ibb.co/sPs3FfF/qgs-projekty-smazat.png)
 2) úprava demodat Prahy - odstranění vrstev "Ortophoto map" a "Population statistics". Nelze se k jejich souborům dostat automaticky. Orotofoto by asi šlo načíst, ale tu populaci bych odstranil úplně.
 * Při publikaci projektu se nepřeklikávají záložky v rámci kroku 3.SETTINGS - respektive je stále zobrazena záložka Project a nelze překliknout na Layers nebo Topics. 
+* při publikaci se nezobrazí vrstvy "ukryté" v .gpkg - následně v seznamu vrstev jsou, ale nejdou zobrazit a mají prázdnou atributovou tabulku
 * pop-up zmizí po vypnutí atributové tabulky
 * HOTOVO - pop-upy se nezobrazují přes ikonu i
 * HOTOVO - měření polohy - perimetr v km, ale plocha v m2
