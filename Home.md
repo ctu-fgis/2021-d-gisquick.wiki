@@ -30,6 +30,7 @@ Welcome to the 2021-d-gisquick wiki!
 * Při publikaci projektu se nepřeklikávají záložky v rámci kroku 3.SETTINGS - respektive je stále zobrazena záložka Project a nelze překliknout na Layers nebo Topics. 
 * při publikaci se nezobrazí vrstvy "ukryté" v .gpkg - následně v seznamu vrstev jsou, ale nejdou zobrazit a mají prázdnou atributovou tabulku
 * pop-up zmizí po vypnutí atributové tabulky
+* plugin neumí načíst předdefinovaná měřítka z QGISu - nebo je možná chyba na mé straně. U demodat vše funguje, nicméně ani přes úpravu nastavení jsem nedokázal tuto funkci umožnit u mých projektů.
 * HOTOVO - pop-upy se nezobrazují přes ikonu i
 * HOTOVO - měření polohy - perimetr v km, ale plocha v m2
 
